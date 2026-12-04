@@ -76,6 +76,10 @@ The wall colour tells you the level: red, orange, gold, green, blue, indigo, vio
 
 A slow march on the title. In play, a drum cadence that quickens and gets louder as the ground gets closer, a radar ping while a jet is diving, and the wind while a gust blows.
 
-## Building
+## Version
 
-Source and build files live alongside this repo in the project folder. `make` assembles with DASM (`-f3 -v0 -Isrc`); `make run` opens the result in Stella.
+Build 114.
+
+## About
+
+The source code is not part of this repository. The game is assembled with DASM and tested in Stella.
