@@ -4,6 +4,10 @@ An Atari 2600 game, 4K, written in 6502 assembly. One trooper, one parachute, ei
 
 `bin/dropshoot.bin` is the game. It runs in Stella and on real hardware from a Harmony cartridge (NTSC).
 
+![Drop & Shoot title screen](images/dropshoot-title.png)
+
+The full instructions are in the [game manual](manual/dropshoot-manual.md) (also as a [PDF](manual/dropshoot-manual.pdf)).
+
 ## The idea
 
 You hang under your canopy at one height on the screen while the shaft scrolls up past you. Steer left and right, shoot, and get to the bottom. When the ground rises into view, land on the orange pad. Miss it and you lose a canopy; lose all three and the run is over. Eight levels, each a little faster and each adding one new thing. The eighth repeats.
