@@ -153,3 +153,5 @@ On a Mac keyboard, hold fn with the function key.
 Build 114. Made by Robert Gremillion.
 
 Made with AI assistance (Claude, by Anthropic).
+
+Free to play, share and hack, not to sell. Licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). For cartridges or other commercial use, contact Robert Gremillion.
